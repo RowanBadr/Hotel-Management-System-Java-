@@ -1,2 +1,17 @@
-# Hotel-Management-System-Java-
-A Java-based hotel management system developed as a console application to manage hotel operations such as rooms, bookings, and customer information. The project demonstrates object-oriented programming principles including encapsulation, inheritance, and structured program flow.
+# 🏨 Hotel Management System (Java)
+
+A **Java console-based Hotel Management System** designed to simulate basic hotel operations such as managing rooms, customers, and bookings.  
+This project was developed for academic practice to demonstrate **Object-Oriented Programming (OOP)** concepts in Java.
+
+## ✨ Features
+- 🛏️ Manage hotel rooms
+- 👤 Manage customer information
+- 📅 Handle bookings and reservations
+- 🧩 Object-Oriented design
+- 🖥️ Menu-driven console interface
+
+
+## 🛠️ Technologies Used
+- **Java**
+- Object-Oriented Programming (OOP)
+- Console I/O
